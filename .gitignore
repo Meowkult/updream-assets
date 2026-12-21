@@ -1,0 +1,15 @@
+# Allow only the skill and its documentation. Keep all user data outside this repo.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/
+!/scripts/
+!/tests/
+/agents/*
+!/agents/openai.yaml
+/scripts/*
+!/scripts/assets.py
+/tests/*
+!/tests/test_portable.py
