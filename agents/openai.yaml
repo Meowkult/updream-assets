@@ -1,4 +1,4 @@
 interface:
   display_name: "Updream 资产管理器"
-  short_description: "用本地索引查找素材和画布引用，预览或执行云端改名、移动与撤销"
-  default_prompt: "使用 $updream-assets 查找日落素材，列出所在目录和画布引用，只查本地索引，不做修改。"
+  short_description: "检索、整理与去重 Updream 资产，核对本地和个人云端的双向原文件同步"
+  default_prompt: "使用 $updream-assets 核对本地与个人云端原文件，预览要上传、下载、改名和移动的素材，暂不提交。"
